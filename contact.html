@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book Seun Ade | Send an enquiry (demo)</title>
+  <meta name="description" content="Sample enquiry form and WhatsApp placeholder for booking Seun Ade, a fictional speaker and leadership coach. A demo by Em &amp; A Studios.">
+  <meta name="theme-color" content="#14281f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Seun Ade (demo concept)">
+  <meta property="og:locale" content="en_NG">
+  <meta property="og:title" content="Book Seun Ade | Send an enquiry (demo)">
+  <meta property="og:description" content="Sample enquiry form and WhatsApp placeholder for booking Seun Ade, a fictional speaker and leadership coach. A demo by Em &amp; A Studios.">
+  <meta property="og:image" content="og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <p class="demo">Demo concept by Em &amp; A Studios — not a live website</p>
+  <header class="bar">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Seun Ade home">Seun Ade</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="programmes.html">Programmes</a>
+        <a href="book-media.html">Book &amp; Media</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="btn btn-lime" href="contact.html#enquiry">Book Seun</a>
+      </nav>
+    </div>
+  </header>
+</div>
+
+<main id="main">
+<section class="band opener-contact forest" id="enquiry">
+  <div class="wrap contact">
+    <div class="stack">
+      <h1>Book Seun</h1>
+      <p class="lead">Tell me what you’re planning. A rough date and a sentence about the audience is plenty to start with.</p>
+      <ul class="ways" style="margin-top:36px">
+        <li class="wa" id="whatsapp"><h3>WhatsApp</h3><p>+234 800 000 0000 (placeholder)</p><button class="btn btn-lime" type="button" data-whatsapp>Chat on WhatsApp</button><p class="done" role="status"></p></li>
+        <li><h3>Email</h3><p>hello@seunade.example (placeholder)</p></li>
+        <li><h3>Based in</h3><p>Lagos, and happy to travel (sample)</p></li>
+      </ul>
+    </div>
+    <form data-demo>
+      <h2 class="full" style="font-size:clamp(28px,2.6vw,36px)">Send an enquiry</h2>
+      <div><label for="ct-name">Your name</label><input id="ct-name" name="name" autocomplete="name" required></div>
+      <div><label for="ct-email">Email address</label><input id="ct-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+      <div><label for="ct-org">Organisation <span>(optional)</span></label><input id="ct-org" name="organisation" autocomplete="organization"></div>
+      <div><label for="ct-type">What is it about?</label><select id="ct-type" name="type"><option value="keynote">A keynote talk</option><option value="lead-lab">The Lead Lab</option><option value="coaching">One-to-one coaching</option><option value="workshop">A team workshop</option><option value="book">The book</option><option value="media">Media or interview</option><option value="other">Something else</option></select></div>
+      <div><label for="ct-date">Rough date <span>(optional)</span></label><input id="ct-date" name="date" placeholder="Mid-March, for example"></div>
+      <div><label for="ct-place">City or online <span>(optional)</span></label><input id="ct-place" name="place"></div>
+      <div class="full"><label for="ct-message">What are you planning?</label><textarea id="ct-message" name="message" required placeholder="The event, who will be there and what you hope they leave with"></textarea></div>
+      <div class="full"><button class="btn btn-forest" type="submit">Send enquiry</button><p class="done" role="status"></p><p class="note">Demo form. Nothing is sent, saved or booked.</p></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot forest">
+  <div class="wrap">
+    <div class="row">
+      <a class="logo" href="index.html" aria-label="Seun Ade home">Seun Ade</a>
+      <nav aria-label="Footer">
+        <a href="about.html">About</a>
+        <a href="programmes.html">Programmes</a>
+        <a href="book-media.html">Book &amp; Media</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html#whatsapp">WhatsApp (placeholder)</a>
+      </nav>
+    </div>
+    <p class="fine">Demo concept by Em &amp; A Studios. Seun Ade is a fictional person, not a client. The talks, programmes, book, media features and contact details are samples, and the photos are stock images of models.</p>
+  </div>
+</footer>
+</body>
+</html>
