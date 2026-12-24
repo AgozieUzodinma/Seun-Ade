@@ -1,5 +1,5 @@
 /* Seun Ade: demo concept by Em & A Studios. Change the brand here. */
-@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin.woff2) format("woff2")}
+@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(archivo-latin.woff2) format("woff2")}
 :root{
   --forest:#14281f; --forest-2:#1e3a2d; --mint:#e9f0ea; --sage:#a9bdb0;
   --lime:#c5f277; --lime-lift:#d9ff94; --clay:#ff7a4d; --white:#fff;
